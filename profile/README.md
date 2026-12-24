@@ -1,8 +1,3 @@
-## Hi there 👋
-
-<!--
-
-**Here are some ideas to get you started:**
 <p align="center">
   <a href="#preview">Preview</a> · <a href="#features">Features</a> · <a href="#overview">Overview</a> · <a href="#requirements">Requirements</a> · <a href="#setup">Setup</a> · <a href="#faq">FAQ</a>
 </p>
@@ -140,9 +135,3 @@ No. There is no key, no login and no subscription: download the full build and p
 </p>
 
 <p align="center"><sub>Shack Private Escape from Tarkov · full build · updated 24.12.2026</sub></p>
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
